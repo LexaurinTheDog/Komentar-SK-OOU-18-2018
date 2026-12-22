@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 18/2018 Z. z., o ochrane osobných údajov
 
+> **Upozornenie:** Podľa čl. I § 56 písm. a) zákona č. 339/2026 Z. z. o zabezpečení ochrany fyzických osôb pri spracúvaní osobných údajov a o zmene a doplnení niektorých zákonov (zákon o ochrane osobných údajov) sa tento predpis zrušuje s účinnosťou od 1. 1. 2027; komentované znenie je účinné do 31. 12. 2026. Po tomto dni komentár zachytáva už len predchádzajúci právny stav (pozri komentár k zákonu č. 339/2026 Z. z., [Komentar-SK-ZOOU-339-2026](https://github.com/LexaurinTheDog/Komentar-SK-ZOOU-339-2026)).
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákon o ochrane osobných údajov** — vykonávací predpis k Nariadeniu GDPR upravujúci ochranu osobných údajov fyzických osôb na Slovensku. Zákon nadobudol účinnosť 25. mája 2018. Má 113 paragrafových jednotiek (§ 1 – § 112).
 
 ## O tomto komentári
