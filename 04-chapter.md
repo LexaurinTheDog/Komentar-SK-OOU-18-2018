@@ -678,6 +678,12 @@ Osobitne významné je písmeno e) odseku 2, ktoré sankcionuje nesplnenie prík
 
 Celková architektúra § 104 tak vytvára ucelený sankčný systém rozlišujúci medzi jednotlivými kategóriami povinných subjektov (prevádzkovateľ, príslušný orgán, sprostredkovateľ, certifikačný subjekt, monitorujúci subjekt) a medzi rôznou závažnosťou porušených povinností, pričom paralelný odkaz na zodpovedajúce ustanovenia GDPR v každom jednotlivom písmene zabezpečuje, že vnútroštátna sankčná úprava je plne kompatibilná a synchronizovaná s priamo účinným nariadením Únie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/29/2020](https://obcan.justice.sk/content/public/item/9e2ab386-e7b9-45f4-bb8b-393cd344d844) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-29-2020.md)
+  > „S konkretizáciu na prejednávanú vec a v kontexte vyššie uvedeného má teda kasačný súd za to, že žalovaný mal postupovať podľa zákona č. 18/2018 Z.z. keď uloženie sankcie - pokuty za porušenie niektorej zo základných zásad spracúvania osobných údajov v § 104 ods. 2 písm. a/ zákona č. 18/2018 Z.z. je formulované ako možnosť bez stanovenia jej minimálnej výšky, čo možno považovať za liberálnejšie. Takáto právna úprava môže pre žalobkyňu v konečnom dôsledku znamenať priaznivejšie rozhodnutie. Zároveň nemožno očakávať, že by sťažovateľ iba v dôsledku rozšírenia rozsahu pokuty a zvýšenia jej hornej hranice až na 20000000,- € uložil žalobkyni pokutu vyššiu ako mal v úmysle.“
+  *Poznámka:* Kasačný súd porovnával úpravu pokút podľa zákona č. 18/2018 Z. z. s predchádzajúcim zákonom č. 122/2013 Z. z. z hľadiska priaznivosti pre páchateľa správneho deliktu.
+
 ### § 105 — Poriadkové pokuty
 
 > **§ 105**
@@ -745,6 +751,16 @@ Osobitne významné je kritérium podľa písmena h) – spôsob, akým sa úrad
 Odsek 2 upravuje tzv. konzumáciu (absorpciu) pokút pri súbehu viacerých porušení tými istými alebo súvisiacimi spracovateľskými operáciami – celková suma pokuty v takom prípade nesmie presiahnuť výšku ustanovenú za najzávažnejšie z porušení. Táto zásada zamedzuje kumulatívnemu ukladaniu samostatných pokút za každé jednotlivé porušenie vyplývajúce z jedného a toho istého skutkového deja, čím sa zabraňuje neprimeranej dvojitej či viacnásobnej sankcii za v podstate jeden komplexný protiprávny stav.
 
 Odseky 3 a 5 stanovujú premlčacie lehoty pre uloženie pokuty a poriadkovej pokuty, ktoré sú koncipované rozdielne – pokutu podľa § 104 možno uložiť do dvoch rokov od zistenia porušenia úradom, najneskôr však do piatich rokov od samotného porušenia (subjektívna a objektívna lehota), zatiaľ čo poriadkovú pokutu podľa § 105 možno uložiť v podstatne kratšej lehote šiestich mesiacov od porušenia povinnosti – čo zodpovedá jej povahe procesného donucovacieho prostriedku, ktorého účinnosť je viazaná na bezprostrednú časovú súvislosť s prebiehajúcim výkonom dozoru alebo kontroly. Odsek 4 navyše umožňuje (a v podstate ukladá) opakované uloženie poriadkovej pokuty, ak povinnosť naďalej nebola splnená v určenej lehote – ide teda o gradujúci nástroj vynucovania súčinnosti, ktorý možno použiť opakovane až do splnenia požadovanej povinnosti. Napokon odsek 6 určuje, že pokuty a poriadkové pokuty sú príjmom štátneho rozpočtu, nie príjmom samotného úradu, čím sa vylučuje akýkoľvek finančný záujem úradu na výške ukladaných sankcií.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Asan/29/2020](https://obcan.justice.sk/content/public/item/9e2ab386-e7b9-45f4-bb8b-393cd344d844) — 24. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Asan-29-2020.md)
+  > „S konkretizáciu na prejednávanú vec a v kontexte vyššie uvedeného má teda kasačný súd za to, že žalovaný mal postupovať podľa zákona č. 18/2018 Z.z. keď uloženie sankcie - pokuty za porušenie niektorej zo základných zásad spracúvania osobných údajov v § 104 ods. 2 písm. a/ zákona č. 18/2018 Z.z. je formulované ako možnosť bez stanovenia jej minimálnej výšky, čo možno považovať za liberálnejšie.“
+  >
+  > „Navyše, v § 106 ods. 1 zákona č. 18/2018 Z.z. zákonodarca poskytol širší výpočet osobitných okolností,“
+  >
+  > „v záujme individualizácie uloženia sankcie, čo rovnako môže znamenať pre žalobkyňu priaznivejšie rozhodnutie.“
+  *Poznámka:* Kasačný súd porovnával úpravu pokút podľa zákona č. 18/2018 Z. z. s predchádzajúcim zákonom č. 122/2013 Z. z. z hľadiska priaznivosti pre páchateľa správneho deliktu.
 
 ## ŠIESTA ČASŤ — SPOLOČNÉ, PRECHODNÉ A ZÁVEREČNÉ USTANOVENIA
 

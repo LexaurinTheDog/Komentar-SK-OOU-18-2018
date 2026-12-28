@@ -46,6 +46,13 @@ Praktický význam definície spočíva v tom, že určuje hranicu medzi anonymn
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Svk/5/2025](https://obcan.justice.sk/content/public/item/64444fa6-fec1-4787-95d6-d2f50c551232) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-5-2025.md)
+  > „V tomto smere žalobca žiadal Záznamy o hodnotení a prerokovaní záverov hodnotenia dotknutých nadriadených v služobnom pomere, pričom takto žiadané informácie konkretizoval jednak funkciou, ktorú dotknuté osoby zastávali“
+  >
+  > „a jednak presne vymedzeným časovým rámcom, v ktorom určité osoby tieto funkcie vykonávali, respektíve zastávali (roky 2018 až 2021). Za takéhoto stavu najvyšší správny súd sa stotožnil so žalovaným, že žalobca vo svojej žiadosti označil osoby príslušníkov Policajného zboru tak, že sú nezameniteľní s inými, teda v žiadosti uviedol taký súhrn prvkov, ktoré je nevyhnutné podľa § 2 zákona č. 18/2018 Z.z. subsumovať pod pojem „osobný údaj“.“
+
 ### § 3 — Pôsobnosť
 
 > **§ 3**
@@ -377,6 +384,12 @@ Odsek 2 spresňuje kvalitatívne požiadavky na právny základ podľa písmen c
 Odsek 3 upravuje tzv. test zlučiteľnosti účelu, ktorý sa uplatní, ak prevádzkovateľ zamýšľa spracúvať údaje na iný účel, než na ktorý boli pôvodne získané, a toto ďalšie spracúvanie nie je kryté novým súhlasom ani osobitným predpisom. Zákon vymenúva päť demonštratívnych kritérií posúdenia zlučiteľnosti: väzbu medzi pôvodným a novým účelom, okolnosti získania údajov (najmä povahu vzťahu medzi dotknutou osobou a prevádzkovateľom — napríklad, či mala dotknutá osoba dôvodné očakávanie ďalšieho použitia údajov), povahu údajov (najmä, či ide o osobitné kategórie údajov podľa § 16 alebo údaje o uznaní viny podľa § 17, ktoré si vyžadujú prísnejšie posúdenie), možné následky ďalšieho spracúvania pre dotknutú osobu a existenciu primeraných záruk, ako je šifrovanie alebo pseudonymizácia. Toto ustanovenie úzko nadväzuje na zásadu obmedzenia účelu podľa § 7 a poskytuje konkrétny metodický rámec na jej aplikáciu v hraničných prípadoch.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Asan/10/2021](https://obcan.justice.sk/content/public/item/21962c85-bee3-4bac-97d6-5a06195e3de8) — 30. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Asan-10-2021.md)
+  > „Oprávnenie a súčasne aj povinnosť dopravcu zisťovať naplnenie tejto nevyhnutnej podmienky vyplýva priamo zo zákona a to § 108 ods. 1 zákona o pobyte cudzincov, ktorý je v tomto smere lex specialis k všeobecnej úprave danej zákonom č. 18/2018 Z.z. o ochrane osobných údajov a o zmene a doplnení niektorých zákonov (ďalej len „zákon č. 18/2018 Z.z.“). To znamená, že zákonnosť spracúvania osobného údaju cestujúceho bola v danom prípade daná (minimálne) s odkazom na znenie § 13 ods. 1 písm. b) a c) zákona č. 18/2018 Z.z., pretože spracúvanie osobných údajov je nevyhnutné na plnenie zmluvy o preprave osoby, pričom spracovaním dotknutá osoba mala byť cestujúcim a súčasne spracovanie osobných údajov bolo nevyhnutné podľa § 108 ods. 1 zákona o pobyte cudzincov.“
+  *Poznámka:* Kasačný súd sa opiera o § 13 ods. 1 zákona; pri spracúvaní v pôsobnosti nariadenia (EÚ) 2016/679 zodpovedajú týmto právnym základom písm. b) a c) jeho čl. 6 ods. 1.
 
 ### § 14 — Podmienky poskytnutia súhlasu so spracúvaním osobných údajov
 
